@@ -1,0 +1,51 @@
+!*RPC Filename: D:\----\H1298YHL1HLMAN0410.txt
+!*RPC Version RoboPlan:  64bit 8.00.02.000
+!*RPC Version codegenerator: 1.4
+!*RPC Date and time of generation: 10/04/2024 11:21:35
+RESTART
+
+!*RPC Used weldinglists
+LIST 16 = (3111,3,0,65,85,-20,490,0,357,18,-5,0,0,0,0,0,0,0,0,0,0,174)
+
+!*RPC Declaration variables
+VAR SP
+
+!* Etc 
+! Text vor MAIN
+
+
+PROC SUCH
+LIST 999 = (3211,0,0,50,0,0,700,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0)
+$ (999)
+SET (1)
+WAITM (200)
+LERROR:IF IN (1) THEN JUMP LERROR
+GP (SP)
+WHEN IN (1) DURING GC (SP+2) THEN JUMP L001
+RESET (1)
+PAUSE
+DECHANGE
+L001:
+RESET (1)
+DECHANGE
+CHANGE (SP+1)
+GP (SP)
+ENDP
+
+MAIN
+FUNCON ARCCON
+FUNCON ONLCON
+FUNCON ENDCON
+FUNCOFF ONLCON,WIRE
+
+SSPD (0,0)
+!* SPS 'JZ-4':  => 0 [mm] 
+!* SPS 'JZ-3':  => 0 [mm] 
+!* SPS 'JZ-2':  => 0 [mm] 
+!* SPS 'JZ-1':  => 0 [mm] 
+!* SPS 'PLC-4':  => -510 [mm] 
+!* SPS 'PLC-3':  => -410 [mm] 
+!* SPS 'PLC-2':  => -310 [mm] 
+!* SPS 'PLC-1':  => 0 [mm] 
+GP (1)
+GC (2,3)

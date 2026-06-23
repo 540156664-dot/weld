@@ -1,0 +1,93 @@
+!------------------#0#-----------------------------
+
+SEAMR0:
+GP(2,3,4)
+
+
+!FUNCON  EXTOFF,10
+!FUNCON  EXTOFF,11
+!FUNCON  EXTOFF,12
+PAUSE
+
+!--------------------------------------------------
+PASS:=0
+SP:=#0# EP:=#1#
+GP (SP-2)
+DECH
+#0#CHANGE(#1#,#2#)
+#0#STP:=5000+SP CALL SEARCH
+#0#STP:=5000+SP+3 CALL SEARCH
+#0#STP:=5000+SP+6 CALL SEARCH
+ARP1:=#0# ARP2:=#1# ARP3:=#2# ARP4:=#3#
+SP:=#0# EP:=#1# HAI:=#2# OSAN:=0  CALL ROOTWELD DECH
+
+!--------------------------------------------------
+
+
+!FUNCOFF  EXTOFF,10
+!FUNCOFF  EXTOFF,11
+!FUNCOFF  EXTOFF,12
+PAUSE
+GP(4)
+GP(3)
+GP(2)
+PAUS
+
+!--------------------------------------------------
+SEAMF1:
+GP(2)
+GP(3)
+GP(4)
+
+
+!FUNCON  EXTOFF,10
+!FUNCON  EXTOFF,11
+!FUNCON  EXTOFF,12
+
+!--------------------------------------------------
+PASS:=1
+GP(#0#)
+SEAMF#0#:
+DECH
+SP:=#0# EP:=#1# WL1:=#2# WL2:=0 WL3:=0 WL4:=0
+SEAMSTART:=#0# SEAMEND:=#1#
+ARP1:=#0# ARP2:=#1# ARP3:=#2# ARP4:=#3#
+CALL FILLWELD
+#0#
+PASS:=PASS+1
+IF PASS<=LAY THEN JUMP SEAMF#0#
+CALL SMT
+GP(EP+3)
+
+!--------------------------------------------------
+!GP(3)
+!CALL CLEAN
+GP(4,3,2)
+
+
+!FUNCOFF  EXTOFF,10
+!FUNCOFF  EXTOFF,11
+!FUNCOFF  EXTOFF,12
+WPS:=4
+SETVAR(4,WPS)
+OPCUAVAR(0,75,WPSS,'WELDPROCESSSTATUS')
+WAITS(5)
+PAUSE
+END
+
+!--------------------------------------------------
+SYZZ:=0
+OPCUAVAR(0,32,SYZZ,'WORKSTATUS')
+
+!--------------------------------------------------
+FUNCON WIREBACK
+$(1)
+WAITM(700)
+FUNCOFF WIREBACK
+
+!--------------------------------------------------
+GP(3,4)
+PAUSE
+GP(3)
+
+!--------------------------------------------------

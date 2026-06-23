@@ -1,0 +1,8 @@
+# coding=utf-8
+ProType1: ["西安掩护梁","西安顶梁","沈阳掩护梁","沈阳顶梁"]
+
+ProType2: ["立面","平面"]
+
+RobotName: ["Robot_YHL_ZJ_SY","Robot_YHL_CJ_SY","Robot_YHL_ZJ_XA","Robot_YHL_CJ_XA"]
+
+PobotType: ["主机","从机"]

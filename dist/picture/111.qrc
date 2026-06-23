@@ -1,0 +1,19 @@
+<RCC>
+  <qresource prefix="111">
+    <file>匠灵图标.png</file>
+    <file>匠灵图标.jpg</file>
+    <file>e45317df-bb90-4557-8c31-b636c21f8295.jpg</file>
+    <file>781ee397-d7fb-4d39-8488-2e0f3a0ac395.jpg</file>
+    <file>版权所有.png</file>
+    <file>img_v2_8b8f0d3c-caa4-4453-ae6f-5baf4f2c2a8m.png</file>
+    <file>5526a154a9378d155ff2f7282a4bbf4f (1).png</file>
+    <file>img_v2_8b8f0d3c-caa4-4453-ae6f-5baf4f2c2a8m.jpg</file>
+    <file>笑脸.png</file>
+    <file>微信图片_20240507110455.jpg</file>
+    <file>img_v2_31ccfb5e-7f05-446f-8f40-c5c07e16093m.jpg</file>
+    <file>4c023f6f-8c98-4860-b2ee-98dfe4dfdc3c.jpg</file>
+  </qresource>
+  <qresource prefix="222">
+    <file>微信图片_20240425112346.png</file>
+  </qresource>
+</RCC>

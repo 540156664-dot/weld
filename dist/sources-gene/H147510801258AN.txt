@@ -1,0 +1,136 @@
+!*RPC Filename: D:\a--------\----\Z1475\H147510801258AN.txt
+!*RPC Version RoboPlan:  64bit 8.00.02.000
+!*RPC Version codegenerator: 1.4
+!*RPC Date and time of generation: 03/07/2024 8:42:28
+RESTART
+
+!*RPC Used weldinglists
+LIST 14 = (3111,3,0,65,85,-20,490,0,357,18,-5,0,0,0,0,0,0,0,0,0,0,174)
+LIST 16 = (3111,3,0,65,85,-20,490,0,357,18,-5,0,0,0,0,0,0,0,0,0,0,174)
+LIST 10 = (3111,3,0,65,85,-20,490,0,357,18,-5,0,0,0,0,0,0,0,0,0,0,174)
+
+!*RPC Declaration variables
+VAR SP
+
+!* Etc
+! Text vor MAIN
+
+
+PROC SUCH
+LIST 999 = (3211,0,0,50,0,0,700,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0)
+$ (999)
+SET (1)
+WAITM (200)
+LERROR:IF IN (1) THEN JUMP LERROR
+GP (SP)
+WHEN IN (1) DURING GC (SP+2) THEN JUMP L001
+RESET (1)
+PAUSE
+DECHANGE
+L001:
+RESET (1)
+DECHANGE
+CHANGE (SP+1)
+GP (SP)
+ENDP
+
+MAIN
+FUNCON ARCCON
+FUNCON ONLCON
+FUNCON ENDCON
+FUNCOFF ONLCON,WIRE
+
+
+!* SPS 'JZ-3':  => 200 [mm]
+!* SPS 'JZ-2':  => 200 [mm]
+!* SPS 'JZ-1':  => 200 [mm]
+!* SPS 'PLC-3':  => -1000 [mm]
+!* SPS 'PLC-2':  => 200 [mm]
+!* SPS 'PLC-1':  => 500 [mm]
+GP (1)
+GP (2,3)
+$ (14)
+SSPD (0,0)
+GP (4)
+GC (5,6)
+$ (14)
+SSPD (0,0)
+GP (7)
+GC (8,9)
+$ (14)
+SSPD (0,0)
+GP (10)
+GC (11,12)
+$ (14)
+SSPD (0,0)
+GP (13)
+GC (14,15)
+$ (14)
+SSPD (0,0)
+GP (16)
+GC (17,18)
+$ (10)
+SSPD (0,0)
+GP (19)
+GC (20,21)
+$ (14)
+SSPD (0,0)
+GP (22)
+GC (23,24)
+$ (14)
+SSPD (0,0)
+GP (25)
+GC (26,27)
+$ (14)
+SSPD (0,0)
+GP (28)
+GC (29,30)
+$ (14)
+SSPD (0,0)
+GP (31)
+GC (32,33)
+$ (16)
+SSPD (0,0)
+GP (34)
+GC (35,36)
+$ (14)
+SSPD (0,0)
+GP (37)
+GC (38,39)
+$ (14)
+SSPD (0,0)
+GP (40)
+GC (41,42)
+$ (14)
+SSPD (0,0)
+GP (43)
+GC (44,45)
+$ (14)
+SSPD (0,0)
+GP (46)
+GC (47,48)
+$ (14)
+SSPD (0,0)
+GP (49)
+GC (50,51)
+$ (10)
+SSPD (0,0)
+GP (52)
+GC (53,54)
+$ (16)
+GP (55)
+GC (56,57)
+$ (16)
+GP (58)
+GC (59,60)
+$ (14)
+SSPD (0,0)
+GP (61)
+GC (62,63)
+$ (14)
+SSPD (0,0)
+GP (64)
+GC (65,66)
+
+
+END

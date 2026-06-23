@@ -1,0 +1,174 @@
+!*RPC Filename: D:\a--------\----\Z1438\H143810727238AN.txt
+!*RPC Version RoboPlan:  64bit 8.00.02.000
+!*RPC Version codegenerator: 1.4
+!*RPC Date and time of generation: 25/06/2024 10:34:45
+RESTART
+
+!*RPC Used weldinglists
+LIST 12 = (3111,3,0,65,85,-20,490,0,357,18,-5,0,0,0,0,0,0,0,0,0,0,174)
+LIST 14 = (3111,3,0,65,85,-20,490,0,357,18,-5,0,0,0,0,0,0,0,0,0,0,174)
+LIST 18 = (3111,3,0,65,85,-20,490,0,357,18,-5,0,0,0,0,0,0,0,0,0,0,174)
+
+!*RPC Declaration variables
+VAR SP
+
+!* Etc
+! Text vor MAIN
+
+
+PROC SUCH
+LIST 999 = (3211,0,0,50,0,0,700,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0)
+$ (999)
+SET (1)
+WAITM (200)
+LERROR:IF IN (1) THEN JUMP LERROR
+GP (SP)
+WHEN IN (1) DURING GC (SP+2) THEN JUMP L001
+RESET (1)
+PAUSE
+DECHANGE
+L001:
+RESET (1)
+DECHANGE
+CHANGE (SP+1)
+GP (SP)
+ENDP
+
+MAIN
+FUNCON ARCCON
+FUNCON ONLCON
+FUNCON ENDCON
+FUNCOFF ONLCON,WIRE
+
+
+!* SPS 'JZ-3':  => 0 [mm]
+!* SPS 'JZ-2':  => 0 [mm]
+!* SPS 'JZ-1':  => 0 [mm]
+!* SPS 'PLC-3':  => -2000 [mm]
+!* SPS 'PLC-2':  => -1700 [mm]
+!* SPS 'PLC-1':  => -1100 [mm]
+GP (1)
+GP (2,3,4)
+$ (12)
+SSPD (0,0)
+GP (5)
+GC (6,7)
+$ (12)
+SSPD (0,0)
+GP (8)
+GC (9,10)
+$ (12)
+SSPD (0,0)
+GP (11)
+GC (12,13)
+$ (12)
+SSPD (0,0)
+GP (14)
+GC (15,16)
+$ (12)
+SSPD (0,0)
+GP (17)
+GC (18,19)
+$ (12)
+SSPD (0,0)
+GP (20)
+GC (21,22)
+$ (12)
+SSPD (0,0)
+GP (23)
+GC (24,25)
+$ (12)
+SSPD (0,0)
+GP (26)
+GC (27,28)
+$ (12)
+SSPD (0,0)
+GP (29)
+GC (30,31)
+$ (12)
+SSPD (0,0)
+GP (32)
+GC (33,34)
+$ (12)
+SSPD (0,0)
+GP (35)
+GC (36,37)
+$ (12)
+SSPD (0,0)
+GP (38)
+GC (39,40)
+$ (12)
+SSPD (0,0)
+GP (41)
+GC (42,43)
+$ (14)
+SSPD (0,0)
+GP (44)
+GC (45,46)
+$ (14)
+SSPD (0,0)
+GP (47)
+GC (48,49)
+$ (14)
+SSPD (0,0)
+GP (50)
+GC (51,52)
+$ (18)
+SSPD (0,0)
+GP (53)
+GC (54,55)
+$ (12)
+SSPD (0,0)
+GP (56)
+GC (57,58)
+$ (12)
+SSPD (0,0)
+GP (59)
+GC (60,61)
+$ (12)
+SSPD (0,0)
+GP (62)
+GC (63,64)
+$ (12)
+SSPD (0,0)
+GP (65)
+GC (66,67)
+$ (12)
+SSPD (0,0)
+GP (68)
+GC (69,70)
+$ (12)
+SSPD (0,0)
+GP (71)
+GC (72,73)
+$ (12)
+SSPD (0,0)
+GP (74)
+GC (75,76)
+$ (12)
+SSPD (0,0)
+GP (77)
+GC (78,79)
+$ (12)
+SSPD (0,0)
+GP (80)
+GC (81,82)
+$ (12)
+SSPD (0,0)
+GP (83)
+GC (84,85)
+$ (12)
+SSPD (0,0)
+GP (86)
+GC (87,88)
+$ (12)
+SSPD (0,0)
+GP (89)
+GC (90,91)
+$ (12)
+SSPD (0,0)
+GP (92)
+GC (93,94)
+
+
+END

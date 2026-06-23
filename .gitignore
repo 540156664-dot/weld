@@ -1,0 +1,27 @@
+# PyInstaller build artifacts
+dist/build/
+
+# Python runtime and libraries (too large, regenerate with PyInstaller)
+dist/login_win/_internal/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Temporary files
+*.tmp
+*.log
+*.crash
+
+# System files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Archive files
+*.rar
